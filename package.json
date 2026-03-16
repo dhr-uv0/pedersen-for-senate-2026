@@ -1,0 +1,12 @@
+{
+  "name": "pedersen-for-senate-2026",
+  "version": "1.0.0",
+  "description": "Jamie Pedersen 2026 WA Senate District 43 campaign website",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --listen 3000"
+  },
+  "keywords": ["jamie-pedersen", "wa-senate", "district-43", "campaign", "2026"],
+  "license": "UNLICENSED",
+  "private": true
+}

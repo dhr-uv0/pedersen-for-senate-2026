@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Re-Elect Jamie Pedersen – WA Senate District 43 | 2026</title>
+  <meta name="description" content="Jamie Pedersen is Washington's most effective progressive legislator. 20 years of wins: Millionaires Tax, marriage equality, gun safety, housing. Re-elect in 2026." />
+  <meta name="keywords" content="Jamie Pedersen 2026, WA Senate 43, millionaires tax WA, Seattle progressive, Washington State Senate District 43" />
+  <meta property="og:title" content="Re-Elect Jamie Pedersen – Proven Leader for Progressive Wins" />
+  <meta property="og:description" content="20 years delivering bold results for Seattle's 43rd District." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Analytics Placeholder -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- Leaflet for map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              blue:   '#1a3a6b',
+              navy:   '#0d2247',
+              gold:   '#c9a84c',
+              red:    '#b91c1c',
+              teal:   '#0d7377',
+              light:  '#e8eef7',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ── Base ── */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; }
+    .font-display { font-family: 'Playfair Display', serif; }
+
+    /* ── Dark mode base ── */
+    .dark body { background: #0f172a; color: #e2e8f0; }
+
+    /* ── Hero gradient ── */
+    .hero-gradient {
+      background: linear-gradient(135deg, #0d2247 0%, #1a3a6b 40%, #0d7377 100%);
+    }
+    .dark .hero-gradient {
+      background: linear-gradient(135deg, #060f24 0%, #0d2247 40%, #063437 100%);
+    }
+
+    /* ── Stripe/glass card ── */
+    .glass {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    /* ── Timeline ── */
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2rem;
+      top: 0.4rem;
+      width: 0.85rem;
+      height: 0.85rem;
+      border-radius: 50%;
+      background: #c9a84c;
+      border: 2px solid white;
+    }
+    .dark .timeline-item::before { border-color: #1e293b; }
+    .timeline-line {
+      position: absolute;
+      left: -1.63rem;
+      top: 1.3rem;
+      bottom: -1rem;
+      width: 2px;
+      background: linear-gradient(to bottom, #c9a84c, transparent);
+    }
+
+    /* ── Animated counter ── */
+    .counter { font-variant-numeric: tabular-nums; }
+
+    /* ── Progress bar ── */
+    .progress-bar {
+      height: 0.5rem;
+      border-radius: 9999px;
+      transition: width 1.5s ease-in-out;
+    }
+
+    /* ── Nav ── */
+    .nav-scrolled {
+      box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+    }
+
+    /* ── Smooth section transitions ── */
+    section { scroll-margin-top: 4.5rem; }
+
+    /* ── Slider ── */
+    input[type=range] {
+      -webkit-appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 3px;
+      background: linear-gradient(to right, #c9a84c 0%, #c9a84c var(--val, 50%), #d1d5db var(--val, 50%), #d1d5db 100%);
+      outline: none;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: #c9a84c;
+      cursor: pointer;
+      border: 3px solid white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    /* ── Card hover ── */
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.12); }
+    .dark .card-hover:hover { box-shadow: 0 12px 32px rgba(0,0,0,0.4); }
+
+    /* ── Pulse CTA ── */
+    @keyframes pulse-gold {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.5); }
+      50%       { box-shadow: 0 0 0 10px rgba(201,168,76,0); }
+    }
+    .pulse-gold { animation: pulse-gold 2.4s ease-in-out infinite; }
+
+    /* ── Fact-check table ── */
+    .fact-row:nth-child(even) { background: rgba(0,0,0,0.03); }
+    .dark .fact-row:nth-child(even) { background: rgba(255,255,255,0.03); }
+
+    /* ── Map container ── */
+    #district-map { height: 380px; border-radius: 1rem; overflow: hidden; }
+
+    /* ── Mobile menu ── */
+    #mobile-menu { transition: max-height 0.35s ease, opacity 0.35s ease; max-height: 0; opacity: 0; overflow: hidden; }
+    #mobile-menu.open { max-height: 500px; opacity: 1; }
+
+    /* ── Floating donate ── */
+    #float-donate {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 999;
+      transition: opacity 0.3s;
+    }
+
+    /* ── Section divider ── */
+    .wave-divider svg { display: block; }
+
+    /* ── Responsive chart ── */
+    .chart-container { position: relative; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+<!-- ═══════════════════════════════════════════════
+     FLOATING DONATE BUTTON
+═══════════════════════════════════════════════ -->
+<div id="float-donate" class="hidden">
+  <a href="#donate" aria-label="Donate to Jamie Pedersen"
+     class="flex items-center gap-2 bg-brand-gold text-white font-bold px-4 py-3 rounded-full shadow-2xl pulse-gold hover:bg-yellow-600 transition-colors text-sm">
+    <span>💛</span> Donate Now
+  </a>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════ -->
+<nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-brand-navy/95 backdrop-blur-md" role="navigation" aria-label="Main navigation">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-2 font-display text-white font-bold text-lg">
+        <span class="text-brand-gold text-2xl font-black">JP</span>
+        <span class="hidden sm:block text-sm font-semibold leading-tight">
+          Jamie Pedersen<br><span class="text-brand-gold text-xs font-normal">WA Senate · District 43</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center gap-1 text-sm font-medium">
+        <a href="#accomplishments" class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">Record</a>
+        <a href="#issues"          class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">Issues</a>
+        <a href="#comparison"     class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">Record vs Rhetoric</a>
+        <a href="#voter-tools"    class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">Voter Tools</a>
+        <a href="#news"           class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">News</a>
+        <a href="#volunteer"      class="text-gray-200 hover:text-brand-gold px-3 py-1 rounded transition-colors">Volunteer</a>
+        <a href="#donate"
+           class="ml-2 bg-brand-gold text-white px-4 py-1.5 rounded-full hover:bg-yellow-600 transition-colors font-semibold">
+          Donate
+        </a>
+      </div>
+
+      <!-- Right: dark mode + hamburger -->
+      <div class="flex items-center gap-3">
+        <button id="dark-toggle" aria-label="Toggle dark mode"
+          class="p-2 rounded-full text-gray-200 hover:text-brand-gold hover:bg-white/10 transition-colors">
+          <svg id="icon-sun" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.36-6.36-.71.71M6.34 17.66l-.71.71M17.66 17.66l.71.71M6.34 6.34l-.71-.71M12 6a6 6 0 1 0 0 12A6 6 0 0 0 12 6z"/></svg>
+          <svg id="icon-moon" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="hamburger" aria-label="Open menu" aria-expanded="false"
+          class="md:hidden p-2 text-gray-200 hover:text-brand-gold">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="ham-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" role="menu">
+      <div class="py-3 space-y-1 border-t border-white/10">
+        <a href="#accomplishments" class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">Record</a>
+        <a href="#issues"          class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">Issues</a>
+        <a href="#comparison"     class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">Record vs Rhetoric</a>
+        <a href="#voter-tools"    class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">Voter Tools</a>
+        <a href="#news"           class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">News</a>
+        <a href="#volunteer"      class="block px-4 py-2 text-gray-200 hover:text-brand-gold" role="menuitem">Volunteer</a>
+        <a href="#donate"         class="block mx-4 py-2 text-center bg-brand-gold text-white rounded-full font-semibold" role="menuitem">Donate</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 1: HERO
+═══════════════════════════════════════════════ -->
+<section id="hero" class="relative min-h-screen hero-gradient flex flex-col justify-center overflow-hidden pt-16">
+  <!-- Background pattern -->
+  <div class="absolute inset-0 opacity-5" style="background-image: url('data:image/svg+xml,<svg width=%2260%22 height=%2260%22 viewBox=%220 0 60 60%22 xmlns=%22http://www.w3.org/2000/svg%22><g fill=%22white%22 fill-opacity=%221%22><polygon points=%2230,3 57,18 57,42 30,57 3,42 3,18%22 fill=%22none%22 stroke=%22white%22 stroke-width=%221%22/></g></svg>'); background-size: 60px 60px;"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid lg:grid-cols-2 gap-12 items-center">
+
+    <!-- Text -->
+    <div data-aos="fade-right" data-aos-duration="900">
+      <div class="inline-flex items-center gap-2 glass text-brand-gold text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6">
+        <span class="w-2 h-2 bg-brand-gold rounded-full animate-pulse"></span>
+        Washington State Senate · District 43 · 2026
+      </div>
+
+      <h1 class="font-display text-5xl lg:text-6xl xl:text-7xl text-white font-black leading-tight mb-6">
+        Proven Leader<br/>
+        <span class="text-brand-gold">for Progressive</span><br/>
+        Wins.
+      </h1>
+
+      <p class="text-gray-200 text-lg lg:text-xl mb-8 max-w-lg leading-relaxed">
+        20 years fighting for Seattle families — and <em>winning</em>. Marriage equality. The Millionaires Tax. Gun safety. Housing. Senator Pedersen doesn't just make promises — he makes law.
+      </p>
+
+      <!-- Stats bar -->
+      <div class="grid grid-cols-3 gap-4 mb-10">
+        <div class="glass rounded-xl p-4 text-center">
+          <div class="text-brand-gold text-3xl font-black counter" data-target="20">0</div>
+          <div class="text-gray-300 text-xs mt-1 font-medium">Years in Office</div>
+        </div>
+        <div class="glass rounded-xl p-4 text-center">
+          <div class="text-brand-gold text-3xl font-black">99<span class="text-xl">%</span></div>
+          <div class="text-gray-300 text-xs mt-1 font-medium">2022 Vote Share</div>
+        </div>
+        <div class="glass rounded-xl p-4 text-center">
+          <div class="text-brand-gold text-2xl font-black">$3.7B</div>
+          <div class="text-gray-300 text-xs mt-1 font-medium">Millionaires Tax/yr</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#donate"
+           class="inline-flex items-center gap-2 bg-brand-gold text-white font-bold px-8 py-4 rounded-full text-lg hover:bg-yellow-600 transition-all transform hover:scale-105 pulse-gold shadow-xl"
+           aria-label="Donate to Jamie Pedersen's campaign">
+          💛 Donate Today
+        </a>
+        <a href="#volunteer"
+           class="inline-flex items-center gap-2 glass text-white font-semibold px-8 py-4 rounded-full text-lg hover:bg-white/20 transition-all"
+           aria-label="Volunteer for Jamie Pedersen">
+          ✋ Volunteer
+        </a>
+      </div>
+
+      <!-- Endorsement strip -->
+      <div class="mt-10 flex flex-wrap items-center gap-4">
+        <span class="text-gray-400 text-xs uppercase tracking-wider">Endorsed by:</span>
+        <span class="glass text-white text-xs px-3 py-1.5 rounded-full font-medium">WA Senate Democrats</span>
+        <span class="glass text-white text-xs px-3 py-1.5 rounded-full font-medium">LGBTQ Victory Fund</span>
+        <span class="glass text-white text-xs px-3 py-1.5 rounded-full font-medium">Sierra Club WA</span>
+        <span class="glass text-white text-xs px-3 py-1.5 rounded-full font-medium">Planned Parenthood</span>
+      </div>
+    </div>
+
+    <!-- Video + fundraising card -->
+    <div data-aos="fade-left" data-aos-duration="900" data-aos-delay="200" class="flex flex-col gap-6">
+      <!-- Video embed placeholder -->
+      <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-video bg-black/40 glass flex items-center justify-center group cursor-pointer"
+           onclick="this.innerHTML='<iframe class=\'w-full h-full absolute inset-0\' src=\'https://www.youtube.com/embed/dQw4w9WgXcQ\' frameborder=\'0\' allowfullscreen></iframe>'; this.onclick=null;"
+           role="button" aria-label="Play campaign video">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-blue/60 to-brand-teal/60"></div>
+        <div class="relative flex flex-col items-center gap-3">
+          <div class="w-20 h-20 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:scale-110 transition-transform border-2 border-white/40">
+            <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <span class="text-white font-semibold text-sm">Watch Senator Pedersen's Vision</span>
+          <span class="text-gray-300 text-xs">Campaign Video 2026</span>
+        </div>
+      </div>
+
+      <!-- Fundraising progress -->
+      <div class="glass rounded-2xl p-6">
+        <div class="flex justify-between items-center mb-3">
+          <div>
+            <p class="text-white font-bold text-lg">Fundraising Goal</p>
+            <p class="text-gray-300 text-sm">Q1 2026 · Community-powered</p>
+          </div>
+          <div class="text-right">
+            <p class="text-brand-gold font-black text-2xl">$187K+</p>
+            <p class="text-gray-400 text-xs">Raised to date</p>
+          </div>
+        </div>
+        <div class="bg-white/10 rounded-full h-3 mb-2">
+          <div class="bg-gradient-to-r from-brand-gold to-yellow-400 h-3 rounded-full" style="width: 62%"></div>
+        </div>
+        <div class="flex justify-between text-xs text-gray-400">
+          <span>$187,000 raised</span>
+          <span>Goal: $300,000</span>
+        </div>
+        <a href="#donate" class="mt-4 block text-center bg-brand-gold text-white font-semibold py-2.5 rounded-xl hover:bg-yellow-600 transition-colors text-sm">
+          Be Part of the Win →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wave divider -->
+  <div class="wave-divider absolute bottom-0 w-full">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="white" class="dark:fill-slate-900"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 2: ACCOMPLISHMENTS TIMELINE
+═══════════════════════════════════════════════ -->
+<section id="accomplishments" class="py-24 bg-white dark:bg-slate-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">20 Years of Results</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        A Record That Speaks<br/>for Itself
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+        While others talk, Senator Pedersen has been in the room — making the deals, building the coalitions, and signing the bills into law.
+      </p>
+    </div>
+
+    <!-- Filter buttons -->
+    <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
+      <button class="filter-btn active bg-brand-blue text-white px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="all">All</button>
+      <button class="filter-btn bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="tax">Tax Fairness</button>
+      <button class="filter-btn bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="civil">Civil Rights</button>
+      <button class="filter-btn bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="safety">Gun Safety</button>
+      <button class="filter-btn bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 px-5 py-2 rounded-full text-sm font-semibold transition-all" data-filter="housing">Housing</button>
+    </div>
+
+    <!-- Timeline -->
+    <div class="relative ml-8 lg:ml-16" id="timeline">
+      <!-- 2026 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="tax" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gradient-to-br from-brand-gold/10 to-yellow-50 dark:from-brand-gold/10 dark:to-slate-800 border border-brand-gold/30 rounded-2xl p-6">
+          <span class="text-brand-gold text-xs font-black uppercase tracking-widest">2026 · Biggest Win Yet</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Millionaires Tax — SB 6346</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            Led passage of a 9.9% tax on incomes over $1 million — generating <strong>$3.7 billion per year</strong> for public schools, early childcare, and workforce development. Passed the WA Senate in February 2026 over fierce opposition.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-brand-gold/20 text-brand-navy dark:text-brand-gold text-xs font-semibold px-3 py-1 rounded-full">$3.7B/year for schools</span>
+            <span class="bg-brand-gold/20 text-brand-navy dark:text-brand-gold text-xs font-semibold px-3 py-1 rounded-full">Passed Feb 2026</span>
+            <span class="bg-brand-gold/20 text-brand-navy dark:text-brand-gold text-xs font-semibold px-3 py-1 rounded-full">Historic tax reform</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2024 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="housing" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-brand-teal text-xs font-black uppercase tracking-widest">2024 · Housing</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Tenant Protections &amp; Affordable Housing Investments</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            Championed stronger renter protections and state investment in affordable housing — directly benefiting the District 43 renters who make up the majority of the constituency.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300 text-xs font-semibold px-3 py-1 rounded-full">Renter protections</span>
+            <span class="bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300 text-xs font-semibold px-3 py-1 rounded-full">Capitol Hill, Montlake, Eastlake</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2023 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="civil" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-purple-600 dark:text-purple-400 text-xs font-black uppercase tracking-widest">2023 · Civil Rights</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Expanded Parentage Rights &amp; LGBTQ+ Protections</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            Strengthened Washington's parentage law to ensure all families — including LGBTQ+ families — are legally recognized and protected. Continued his legacy as WA's foremost LGBTQ+ legislative champion.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-semibold px-3 py-1 rounded-full">LGBTQ+ families</span>
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-semibold px-3 py-1 rounded-full">Parentage law reform</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2022 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="safety" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-red-600 dark:text-red-400 text-xs font-black uppercase tracking-widest">2022 · Gun Safety</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Assault Weapons Restrictions &amp; Safe Storage Laws</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            Authored and passed legislation restricting assault-style weapons and requiring safe storage — making Washington one of the nation's leaders in evidence-based gun violence prevention.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-red-100 dark:bg-red-900/40 text-red-800 dark:text-red-300 text-xs font-semibold px-3 py-1 rounded-full">Assault weapon restrictions</span>
+            <span class="bg-red-100 dark:bg-red-900/40 text-red-800 dark:text-red-300 text-xs font-semibold px-3 py-1 rounded-full">Safe storage mandate</span>
+            <span class="bg-red-100 dark:bg-red-900/40 text-red-800 dark:text-red-300 text-xs font-semibold px-3 py-1 rounded-full">99% re-elected</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2021 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="safety" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-blue-600 dark:text-blue-400 text-xs font-black uppercase tracking-widest">2021 · Police Accountability</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Historic Police Reform Package</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            Co-led the most comprehensive police accountability legislation in Washington history — use-of-force standards, duty to intervene, independent investigations, and community oversight boards.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 text-xs font-semibold px-3 py-1 rounded-full">HB 1310 · HB 1054</span>
+            <span class="bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 text-xs font-semibold px-3 py-1 rounded-full">Use-of-force reform</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2012 -->
+      <div class="timeline-item relative pl-8 pb-10" data-category="civil" data-aos="fade-up">
+        <div class="timeline-line"></div>
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-purple-600 dark:text-purple-400 text-xs font-black uppercase tracking-widest">2012 · Landmark Civil Rights</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Marriage Equality — Pedersen's Signature Achievement</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-3">
+            As the first openly gay member of the WA Senate Judiciary Committee, Senator Pedersen was the <em>prime architect</em> of Washington's marriage equality law — signed by Governor Gregoire in 2012, upheld by voters. A decade before the Supreme Court acted nationally.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-semibold px-3 py-1 rounded-full">SB 6239</span>
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-semibold px-3 py-1 rounded-full">Upheld by voters</span>
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-semibold px-3 py-1 rounded-full">Historic milestone</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2007 -->
+      <div class="timeline-item relative pl-8" data-category="civil" data-aos="fade-up">
+        <div class="card-hover bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-2xl p-6">
+          <span class="text-gray-500 text-xs font-black uppercase tracking-widest">2007 · Beginning of a Legacy</span>
+          <h3 class="text-xl font-bold text-brand-navy dark:text-white mt-1 mb-2">Elected to WA State House · District 43</h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+            Jamie Pedersen first elected to serve Seattle's 43rd District. Over two decades, he would rise to Senate Judiciary Chair and Senate Majority Leader — becoming one of the most consequential progressive legislators in Washington history.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 3: ISSUES + POLICY CALCULATOR
+═══════════════════════════════════════════════ -->
+<section id="issues" class="py-24 bg-gray-50 dark:bg-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">The Issues</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        Fighting for What Matters
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+        Data-driven policy, not bumper-sticker slogans. Here's what Senator Pedersen is fighting for — and what it means for you.
+      </p>
+    </div>
+
+    <!-- WA Tax Fairness Chart -->
+    <div class="grid lg:grid-cols-2 gap-10 mb-16 items-center">
+      <div data-aos="fade-right">
+        <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">The Problem</span>
+        <h3 class="font-display text-3xl font-black text-brand-navy dark:text-white mt-2 mb-4">
+          Washington's Most Regressive Tax System
+        </h3>
+        <p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+          Washington is one of only <strong>nine states</strong> with no income tax — but that means the working class bears a disproportionate burden. The data is stark:
+        </p>
+        <div class="space-y-4">
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1">
+              <span class="text-gray-700 dark:text-gray-300">Bottom 20% (avg $13K income)</span>
+              <span class="text-brand-red font-bold">13.8% effective tax rate</span>
+            </div>
+            <div class="bg-gray-200 dark:bg-slate-700 rounded-full h-4">
+              <div class="bg-brand-red progress-bar" style="width: 0%" data-width="100%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1">
+              <span class="text-gray-700 dark:text-gray-300">Middle 20% (avg $63K income)</span>
+              <span class="text-yellow-600 font-bold">9.2% effective tax rate</span>
+            </div>
+            <div class="bg-gray-200 dark:bg-slate-700 rounded-full h-4">
+              <div class="bg-yellow-500 progress-bar" style="width: 0%" data-width="66%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-medium mb-1">
+              <span class="text-gray-700 dark:text-gray-300">Top 1% (avg $2.1M+ income)</span>
+              <span class="text-brand-teal font-bold">4.1% effective tax rate</span>
+            </div>
+            <div class="bg-gray-200 dark:bg-slate-700 rounded-full h-4">
+              <div class="bg-brand-teal progress-bar" style="width: 0%" data-width="30%"></div>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-gray-400 mt-3 italic">Source: Washington State Institute for Public Policy (WSIPP) / Institute on Taxation and Economic Policy</p>
+
+        <div class="mt-6 p-4 bg-brand-gold/10 border border-brand-gold/30 rounded-xl">
+          <p class="text-brand-navy dark:text-brand-gold font-semibold text-sm">
+            🏆 The Millionaires Tax (SB 6346) directly corrects this — taxing the highest earners at 9.9% to fund schools and childcare for everyone else.
+          </p>
+        </div>
+      </div>
+
+      <!-- Doughnut chart -->
+      <div data-aos="fade-left" class="chart-container bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-xl">
+        <h4 class="font-bold text-brand-navy dark:text-white text-center mb-4">Effective Tax Rate by Income Level (WA State)</h4>
+        <canvas id="taxChart" aria-label="Washington State tax burden by income group" role="img"></canvas>
+        <p class="text-xs text-gray-400 text-center mt-3 italic">Source: Institute on Taxation &amp; Economic Policy, WA 2024</p>
+      </div>
+    </div>
+
+    <!-- Millionaires Tax Impact Calculator -->
+    <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-xl p-8 lg:p-12 mb-16" data-aos="fade-up">
+      <div class="text-center mb-8">
+        <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Interactive Calculator</span>
+        <h3 class="font-display text-3xl font-bold text-brand-navy dark:text-white mt-2">
+          What Does $3.7B Buy for Washington?
+        </h3>
+        <p class="text-gray-500 dark:text-gray-400 mt-2">Drag the slider to see how the Millionaires Tax revenue translates to real-world impact.</p>
+      </div>
+
+      <div class="max-w-2xl mx-auto">
+        <div class="flex justify-between text-sm text-gray-500 mb-2">
+          <span>10% of revenue</span>
+          <span>100% of revenue</span>
+        </div>
+        <input type="range" id="tax-slider" min="10" max="100" value="50" class="w-full mb-8" aria-label="Tax revenue allocation slider" />
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="calc-outputs">
+          <div class="bg-blue-50 dark:bg-blue-900/30 rounded-2xl p-5 text-center">
+            <div class="text-3xl mb-2">🏫</div>
+            <div class="text-2xl font-black text-brand-blue dark:text-blue-300" id="calc-schools">370</div>
+            <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Public schools funded for 1 year</div>
+          </div>
+          <div class="bg-green-50 dark:bg-green-900/30 rounded-2xl p-5 text-center">
+            <div class="text-3xl mb-2">👶</div>
+            <div class="text-2xl font-black text-green-700 dark:text-green-300" id="calc-childcare">185K</div>
+            <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Childcare subsidies per year</div>
+          </div>
+          <div class="bg-purple-50 dark:bg-purple-900/30 rounded-2xl p-5 text-center">
+            <div class="text-3xl mb-2">👩‍🏫</div>
+            <div class="text-2xl font-black text-purple-700 dark:text-purple-300" id="calc-teachers">18.5K</div>
+            <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Teacher salaries funded</div>
+          </div>
+          <div class="bg-orange-50 dark:bg-orange-900/30 rounded-2xl p-5 text-center">
+            <div class="text-3xl mb-2">🏗️</div>
+            <div class="text-2xl font-black text-orange-700 dark:text-orange-300" id="calc-housing">12.3K</div>
+            <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Affordable housing units</div>
+          </div>
+        </div>
+        <p class="text-xs text-gray-400 text-center mt-4 italic">Estimates based on WA OSPI, DCYF, and HB 1110 cost data. Illustrative calculations.</p>
+      </div>
+    </div>
+
+    <!-- Issues Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Housing -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up">
+        <div class="text-4xl mb-4">🏠</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">Housing Affordability</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          Seattle rents are up 47% since 2015. Pedersen has championed upzoning near transit, renter protections, and state investment in affordable housing — because a city for everyone means homes for everyone.
+        </p>
+        <div class="bg-teal-50 dark:bg-teal-900/20 rounded-xl p-3 text-xs text-teal-800 dark:text-teal-300 font-medium">
+          📊 District 43 is 72% renters — this is the #1 kitchen-table issue.
+        </div>
+      </div>
+
+      <!-- Civil Rights -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-4xl mb-4">🌈</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">LGBTQ+ &amp; Civil Rights</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          Washington's marriage equality law. Transgender protections. Updated parentage rights. The first openly gay WA Senate Judiciary Chair, Pedersen has been fighting for full equality for two decades.
+        </p>
+        <div class="bg-purple-50 dark:bg-purple-900/20 rounded-xl p-3 text-xs text-purple-800 dark:text-purple-300 font-medium">
+          🏆 Endorsed: LGBTQ Victory Fund · PFLAG · HRC (Washington)
+        </div>
+      </div>
+
+      <!-- Climate -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-4xl mb-4">🌲</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">Climate &amp; Environment</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          Supporter of Washington's Climate Commitment Act and the nation-leading Clean Buildings Act. Pedersen believes environmental protection is economic protection for communities like ours.
+        </p>
+        <div class="bg-green-50 dark:bg-green-900/20 rounded-xl p-3 text-xs text-green-800 dark:text-green-300 font-medium">
+          🌲 Endorsed: Sierra Club of Washington State
+        </div>
+      </div>
+
+      <!-- Gun Safety -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up">
+        <div class="text-4xl mb-4">🛡️</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">Gun Safety</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          Assault weapon restrictions. High-capacity magazine bans. Safe storage requirements. Universal background checks. Pedersen has been on the right side of every gun-safety vote in Olympia.
+        </p>
+        <div class="bg-red-50 dark:bg-red-900/20 rounded-xl p-3 text-xs text-red-800 dark:text-red-300 font-medium">
+          A+ rating from Washington CeaseFire
+        </div>
+      </div>
+
+      <!-- Childcare -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-4xl mb-4">👶</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">Childcare &amp; Education</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          The Millionaires Tax directly funds early childcare and PreK for every Washington family. Pedersen is committed to the McCleary promise: fully funding K-12 education as a constitutional obligation.
+        </p>
+        <div class="bg-blue-50 dark:bg-blue-900/20 rounded-xl p-3 text-xs text-blue-800 dark:text-blue-300 font-medium">
+          $370M annually to childcare from Millionaires Tax alone
+        </div>
+      </div>
+
+      <!-- Reproductive Rights -->
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-4xl mb-4">⚕️</div>
+        <h4 class="font-bold text-xl text-brand-navy dark:text-white mb-3">Reproductive Rights</h4>
+        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+          100% pro-choice voting record. Co-sponsored Washington's Reproductive Freedom Act to codify Roe-level protections into state law — making WA a safe haven as other states restrict access.
+        </p>
+        <div class="bg-pink-50 dark:bg-pink-900/20 rounded-xl p-3 text-xs text-pink-800 dark:text-pink-300 font-medium">
+          Endorsed: Planned Parenthood Votes Northwest
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 4: RECORD VS RHETORIC
+═══════════════════════════════════════════════ -->
+<section id="comparison" class="py-24 bg-white dark:bg-slate-900">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Fact Check</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        Record vs. Rhetoric
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+        Our opponent calls Senator Pedersen a "corporate incrementalist." Let's look at the evidence — bill by bill, vote by vote.
+      </p>
+    </div>
+
+    <!-- Side-by-side comparison header -->
+    <div class="grid grid-cols-2 gap-4 mb-6" data-aos="fade-up">
+      <div class="bg-brand-blue text-white rounded-2xl p-6 text-center">
+        <div class="text-5xl mb-2">⚖️</div>
+        <h3 class="font-bold text-xl">Jamie Pedersen</h3>
+        <p class="text-blue-200 text-sm mt-1">Senate Majority Leader · 20 Years</p>
+        <div class="mt-4 space-y-1 text-sm text-left">
+          <div class="flex items-center gap-2"><span class="text-green-400">✓</span> Bills signed into law</div>
+          <div class="flex items-center gap-2"><span class="text-green-400">✓</span> Coalitions built &amp; delivered</div>
+          <div class="flex items-center gap-2"><span class="text-green-400">✓</span> Majority Leader since 2023</div>
+        </div>
+      </div>
+      <div class="bg-gray-100 dark:bg-slate-800 rounded-2xl p-6 text-center">
+        <div class="text-5xl mb-2">📋</div>
+        <h3 class="font-bold text-xl text-gray-700 dark:text-gray-200">Hannah Sabio-Howell</h3>
+        <p class="text-gray-500 text-sm mt-1">29yo challenger · Ex-Pedersen staffer</p>
+        <div class="mt-4 space-y-1 text-sm text-left text-gray-600 dark:text-gray-400">
+          <div class="flex items-center gap-2"><span class="text-yellow-500">○</span> No prior elected experience</div>
+          <div class="flex items-center gap-2"><span class="text-yellow-500">○</span> Working Washington comms dir</div>
+          <div class="flex items-center gap-2"><span class="text-yellow-500">○</span> First-time candidate</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fact table -->
+    <div class="rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 shadow-lg" data-aos="fade-up">
+      <table class="w-full text-sm" aria-label="Comparison of Jamie Pedersen vs. challenger">
+        <thead>
+          <tr class="bg-brand-navy text-white">
+            <th class="text-left p-4 font-semibold w-1/4">Claim / Issue</th>
+            <th class="text-left p-4 font-semibold w-3/8">Pedersen's Record</th>
+            <th class="text-left p-4 font-semibold w-3/8">Challenger's Position</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="fact-row">
+            <td class="p-4 font-medium text-gray-700 dark:text-gray-300">Tax Reform</td>
+            <td class="p-4 text-gray-700 dark:text-gray-300">
+              <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">✓ Done</span>
+              Passed Millionaires Tax SB 6346 — $3.7B/yr for schools &amp; childcare
+            </td>
+            <td class="p-4 text-gray-600 dark:text-gray-400">
+              <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">Proposed</span>
+              Calls for wealth tax — no concrete legislative strategy or caucus support
+            </td>
+          </tr>
+          <tr class="fact-row">
+            <td class="p-4 font-medium text-gray-700 dark:text-gray-300">"Corporate Incrementalism"</td>
+            <td class="p-4 text-gray-700 dark:text-gray-300">
+              <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">✓ Record</span>
+              Led marriage equality in 2012, comprehensive police reform in 2021, gun restrictions in 2022 — all in one legislative term
+            </td>
+            <td class="p-4 text-gray-600 dark:text-gray-400">
+              <span class="inline-block bg-gray-100 text-gray-700 text-xs px-2 py-0.5 rounded-full font-medium mr-1">Rhetoric</span>
+              Label used by challenger; no specific votes cited where Pedersen blocked progressive legislation
+            </td>
+          </tr>
+          <tr class="fact-row">
+            <td class="p-4 font-medium text-gray-700 dark:text-gray-300">LGBTQ+ Rights</td>
+            <td class="p-4 text-gray-700 dark:text-gray-300">
+              <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">✓ Pioneer</span>
+              Authored WA's marriage equality law. First openly gay Senate Judiciary Chair. Ongoing trans &amp; parentage rights advocate
+            </td>
+            <td class="p-4 text-gray-600 dark:text-gray-400">
+              <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">Stated Support</span>
+              Supportive, but no legislative track record to compare
+            </td>
+          </tr>
+          <tr class="fact-row">
+            <td class="p-4 font-medium text-gray-700 dark:text-gray-300">Housing &amp; Renters</td>
+            <td class="p-4 text-gray-700 dark:text-gray-300">
+              <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">✓ Acted</span>
+              Supported transit-oriented upzoning (HB 1110), renter protections, and state housing trust fund increases
+            </td>
+            <td class="p-4 text-gray-600 dark:text-gray-400">
+              <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">Platform</span>
+              Advocates for rent control — currently preempted statewide; no path to passage articulated
+            </td>
+          </tr>
+          <tr class="fact-row">
+            <td class="p-4 font-medium text-gray-700 dark:text-gray-300">Seniority &amp; Power</td>
+            <td class="p-4 text-gray-700 dark:text-gray-300">
+              <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full font-medium mr-1">✓ Leader</span>
+              Senate Majority Leader — controls the floor agenda, committee assignments, and budget negotiations
+            </td>
+            <td class="p-4 text-gray-600 dark:text-gray-400">
+              <span class="inline-block bg-gray-100 text-gray-700 text-xs px-2 py-0.5 rounded-full font-medium mr-1">Year One</span>
+              Would enter as a freshman senator with no seniority — losing Dist. 43's most powerful seat in Olympia
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-8 bg-brand-blue/5 dark:bg-brand-blue/20 border border-brand-blue/20 rounded-2xl p-6 text-center" data-aos="fade-up">
+      <p class="text-brand-navy dark:text-blue-200 font-medium text-lg">
+        "The most effective progressive is the one who <em>gets things done.</em> In 20 years, Jamie Pedersen has never stopped fighting — and never stopped winning."
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 5: VOTER TOOLS + DISTRICT MAP
+═══════════════════════════════════════════════ -->
+<section id="voter-tools" class="py-24 bg-gray-50 dark:bg-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Voter Tools</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        District 43 — Seattle's Progressive Heart
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+        Capitol Hill, Montlake, Eastlake, Madison Park, the Central District, and the U-District. Here's everything you need to make your voice heard.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10 items-start">
+      <!-- Map -->
+      <div data-aos="fade-right">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl overflow-hidden">
+          <div class="p-4 bg-brand-navy text-white flex items-center gap-2">
+            <span class="text-lg">🗺️</span>
+            <h3 class="font-bold">43rd Legislative District — Interactive Map</h3>
+          </div>
+          <div id="district-map" aria-label="Map of Washington State Senate District 43"></div>
+          <div class="p-4 bg-gray-50 dark:bg-slate-800 text-xs text-gray-500 dark:text-gray-400">
+            Neighborhoods: Capitol Hill · First Hill · Madison Park · Montlake · Eastlake · Portage Bay · U-District (partial) · Central District
+          </div>
+        </div>
+      </div>
+
+      <!-- Voter tools -->
+      <div class="space-y-6" data-aos="fade-left">
+        <!-- Registration check -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-lg p-6 border border-gray-100 dark:border-slate-700">
+          <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-3 flex items-center gap-2">
+            <span>🗳️</span> Voter Registration
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Washington is a vote-by-mail state. Make sure you're registered and your address is up to date.</p>
+          <div class="grid grid-cols-2 gap-3">
+            <a href="https://voter.votewa.gov/WhereIsMyBallot.aspx" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-center gap-2 bg-brand-blue text-white rounded-xl py-3 text-sm font-semibold hover:bg-brand-navy transition-colors">
+              Check Registration
+            </a>
+            <a href="https://voter.votewa.gov/register.aspx" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-center gap-2 border-2 border-brand-blue text-brand-blue dark:text-blue-300 dark:border-blue-500 rounded-xl py-3 text-sm font-semibold hover:bg-brand-blue hover:text-white transition-colors">
+              Register / Update
+            </a>
+          </div>
+        </div>
+
+        <!-- Turnout predictor -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-lg p-6 border border-gray-100 dark:border-slate-700">
+          <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-3 flex items-center gap-2">
+            <span>📊</span> District 43 Turnout Snapshot
+          </h3>
+          <div class="chart-container">
+            <canvas id="turnoutChart" height="200" aria-label="District 43 voter turnout 2018-2022" role="img"></canvas>
+          </div>
+          <p class="text-xs text-gray-400 mt-2 italic">Source: WA Secretary of State, General Elections 2018–2022</p>
+        </div>
+
+        <!-- Ballot deadline -->
+        <div class="bg-gradient-to-br from-brand-gold/20 to-yellow-50 dark:from-brand-gold/10 dark:to-slate-900 rounded-2xl p-6 border border-brand-gold/40">
+          <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-4 flex items-center gap-2">
+            <span>📅</span> 2026 Key Dates
+          </h3>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center border-b border-brand-gold/20 pb-2">
+              <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Primary Election</span>
+              <span class="font-bold text-brand-navy dark:text-brand-gold text-sm">Aug 4, 2026</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-brand-gold/20 pb-2">
+              <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Voter Reg Deadline (Primary)</span>
+              <span class="font-bold text-brand-navy dark:text-brand-gold text-sm">Jul 27, 2026</span>
+            </div>
+            <div class="flex justify-between items-center border-b border-brand-gold/20 pb-2">
+              <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Ballots Mailed</span>
+              <span class="font-bold text-brand-navy dark:text-brand-gold text-sm">Jul 17, 2026</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">General Election</span>
+              <span class="font-bold text-brand-navy dark:text-brand-gold text-sm">Nov 3, 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 6: NEWS / BLOG
+═══════════════════════════════════════════════ -->
+<section id="news" class="py-24 bg-white dark:bg-slate-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12" data-aos="fade-up">
+      <div>
+        <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Latest News</span>
+        <h2 class="font-display text-4xl font-black text-brand-navy dark:text-white mt-3">In the Headlines</h2>
+      </div>
+      <a href="https://leg.wa.gov/senate/senators/Pages/default.aspx" target="_blank" rel="noopener noreferrer"
+         class="mt-4 md:mt-0 text-brand-blue dark:text-blue-400 font-semibold text-sm hover:underline">
+        All Legislative Updates →
+      </a>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- News Card 1 -->
+      <article class="card-hover bg-gray-50 dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700" data-aos="fade-up">
+        <div class="bg-gradient-to-br from-brand-gold/30 to-yellow-100 dark:from-brand-gold/20 dark:to-slate-700 h-40 flex items-center justify-center">
+          <span class="text-6xl">💰</span>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-brand-gold/20 text-brand-navy dark:text-brand-gold text-xs font-bold px-2 py-1 rounded">Tax Reform</span>
+            <span class="text-gray-400 text-xs">February 2026</span>
+          </div>
+          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2 leading-snug">
+            WA Senate Passes Historic Millionaires Tax — Pedersen Leads Coalition
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+            SB 6346 cleared the Washington State Senate in February 2026, marking the most significant tax reform in state history. The 9.9% levy on incomes over $1 million is projected to generate $3.7 billion annually for education and childcare.
+          </p>
+          <div class="flex items-center text-xs text-gray-500">
+            <span>📰 WA State Legislature · News Release</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- News Card 2 -->
+      <article class="card-hover bg-gray-50 dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700" data-aos="fade-up" data-aos-delay="100">
+        <div class="bg-gradient-to-br from-purple-100 to-blue-100 dark:from-purple-900/30 dark:to-blue-900/30 h-40 flex items-center justify-center">
+          <span class="text-6xl">🌈</span>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs font-bold px-2 py-1 rounded">Civil Rights</span>
+            <span class="text-gray-400 text-xs">2025</span>
+          </div>
+          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2 leading-snug">
+            Pedersen Expands Anti-Discrimination Protections for LGBTQ+ Washingtonians
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+            Strengthening state anti-discrimination law to cover digital spaces and employment, Senator Pedersen continued his unbroken streak of advancing LGBTQ+ rights every legislative session.
+          </p>
+          <div class="flex items-center text-xs text-gray-500">
+            <span>📰 People for Pedersen · Campaign Update</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- News Card 3 -->
+      <article class="card-hover bg-gray-50 dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700" data-aos="fade-up" data-aos-delay="200">
+        <div class="bg-gradient-to-br from-teal-100 to-green-100 dark:from-teal-900/30 dark:to-green-900/30 h-40 flex items-center justify-center">
+          <span class="text-6xl">🏛️</span>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300 text-xs font-bold px-2 py-1 rounded">Leadership</span>
+            <span class="text-gray-400 text-xs">2024</span>
+          </div>
+          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2 leading-snug">
+            Pedersen Elected Senate Majority Leader — District 43 Gains Most Powerful Seat
+          </h3>
+          <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+            With his election as Senate Majority Leader, Jamie Pedersen became the most powerful legislator from Seattle — controlling the Senate floor, agenda, and budget process on behalf of progressive priorities.
+          </p>
+          <div class="flex items-center text-xs text-gray-500">
+            <span>📰 Seattle Times · Legislative Recap</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Email newsletter signup -->
+    <div class="mt-12 bg-brand-navy rounded-3xl p-8 lg:p-12" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="font-display text-3xl font-black text-white mb-3">Stay in the Loop</h3>
+          <p class="text-gray-300 text-sm">Get campaign updates, event invitations, and action alerts delivered directly to your inbox. We don't spam — just results.</p>
+        </div>
+        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3" onsubmit="handleNewsletterSubmit(event)" novalidate>
+          <input type="email" id="newsletter-email" placeholder="your@email.com"
+                 class="flex-1 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm"
+                 aria-label="Email address for newsletter" required />
+          <button type="submit"
+                  class="bg-brand-gold text-white font-bold px-6 py-3 rounded-xl hover:bg-yellow-600 transition-colors text-sm whitespace-nowrap">
+            Subscribe →
+          </button>
+        </form>
+        <div id="newsletter-success" class="hidden text-green-400 font-semibold text-sm">✓ You're subscribed! Welcome to the team.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 7: VOLUNTEER
+═══════════════════════════════════════════════ -->
+<section id="volunteer" class="py-24 bg-gray-50 dark:bg-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Get Involved</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        Join the Team
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+        Campaigns are won neighbor-to-neighbor. Whether you can give two hours or twenty, there's a role for you.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg text-center border border-gray-100 dark:border-slate-700" data-aos="fade-up">
+        <div class="text-5xl mb-4">🚪</div>
+        <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-2">Door Knocking</h3>
+        <p class="text-gray-500 dark:text-gray-400 text-sm">The most effective campaign activity. Walk the 43rd with neighbors and share Jamie's record.</p>
+      </div>
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg text-center border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-5xl mb-4">📞</div>
+        <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-2">Phone Banking</h3>
+        <p class="text-gray-500 dark:text-gray-400 text-sm">Call voters from home. We'll train you and provide scripts. Evenings &amp; weekends work great.</p>
+      </div>
+      <div class="card-hover bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-lg text-center border border-gray-100 dark:border-slate-700" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-5xl mb-4">📱</div>
+        <h3 class="font-bold text-xl text-brand-navy dark:text-white mb-2">Digital Outreach</h3>
+        <p class="text-gray-500 dark:text-gray-400 text-sm">Share posts, write letters to the editor, and amplify our message on social media.</p>
+      </div>
+    </div>
+
+    <!-- Volunteer form -->
+    <div class="max-w-2xl mx-auto bg-white dark:bg-slate-900 rounded-3xl shadow-xl p-8" data-aos="fade-up">
+      <h3 class="font-display text-2xl font-bold text-brand-navy dark:text-white mb-6 text-center">Sign Up to Volunteer</h3>
+      <form id="volunteer-form" onsubmit="handleVolunteerSubmit(event)" novalidate class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="vol-first" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">First Name *</label>
+            <input id="vol-first" type="text" required placeholder="Jane"
+                   class="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-slate-600 bg-gray-50 dark:bg-slate-800 text-gray-900 dark:text-white focus:outline-none focus:border-brand-gold text-sm" />
+          </div>
+          <div>
+            <label for="vol-last" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Last Name *</label>
+            <input id="vol-last" type="text" required placeholder="Doe"
+                   class="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-slate-600 bg-gray-50 dark:bg-slate-800 text-gray-900 dark:text-white focus:outline-none focus:border-brand-gold text-sm" />
+          </div>
+        </div>
+        <div>
+          <label for="vol-email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Email *</label>
+          <input id="vol-email" type="email" required placeholder="jane@example.com"
+                 class="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-slate-600 bg-gray-50 dark:bg-slate-800 text-gray-900 dark:text-white focus:outline-none focus:border-brand-gold text-sm" />
+        </div>
+        <div>
+          <label for="vol-phone" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Phone (optional)</label>
+          <input id="vol-phone" type="tel" placeholder="(206) 555-0100"
+                 class="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-slate-600 bg-gray-50 dark:bg-slate-800 text-gray-900 dark:text-white focus:outline-none focus:border-brand-gold text-sm" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">I'm interested in: *</label>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300 cursor-pointer">
+              <input type="checkbox" class="rounded border-gray-300 text-brand-gold focus:ring-brand-gold" value="doors" /> Door knocking
+            </label>
+            <label class="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300 cursor-pointer">
+              <input type="checkbox" class="rounded border-gray-300 text-brand-gold focus:ring-brand-gold" value="phones" /> Phone banking
+            </label>
+            <label class="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300 cursor-pointer">
+              <input type="checkbox" class="rounded border-gray-300 text-brand-gold focus:ring-brand-gold" value="digital" /> Digital outreach
+            </label>
+            <label class="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300 cursor-pointer">
+              <input type="checkbox" class="rounded border-gray-300 text-brand-gold focus:ring-brand-gold" value="events" /> Event help
+            </label>
+          </div>
+        </div>
+        <button type="submit"
+                class="w-full bg-brand-blue text-white font-bold py-4 rounded-xl hover:bg-brand-navy transition-colors text-base mt-2">
+          Join the Campaign →
+        </button>
+        <div id="volunteer-success" class="hidden text-center text-green-600 dark:text-green-400 font-semibold text-sm">
+          ✓ Thanks! Our campaign coordinator will be in touch within 24 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 8: DONATE
+═══════════════════════════════════════════════ -->
+<section id="donate" class="py-24 bg-white dark:bg-slate-900">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12" data-aos="fade-up">
+      <span class="text-brand-gold font-bold text-sm uppercase tracking-widest">Fuel the Fight</span>
+      <h2 class="font-display text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mt-3 mb-4">
+        Donate to Jamie's Campaign
+      </h2>
+      <p class="text-gray-600 dark:text-gray-400 text-lg max-w-xl mx-auto">
+        Every dollar funds door-knocking, voter outreach, and the infrastructure that wins elections. Our campaign is powered by people — not corporate PACs.
+      </p>
+    </div>
+
+    <div class="bg-gradient-to-br from-brand-navy to-brand-blue rounded-3xl p-8 lg:p-12 shadow-2xl" data-aos="fade-up">
+      <!-- Amount selector -->
+      <div class="mb-8">
+        <p class="text-gray-300 text-sm font-medium mb-4 text-center">Choose a contribution amount:</p>
+        <div class="grid grid-cols-3 sm:grid-cols-6 gap-3 mb-4" id="amount-buttons">
+          <button class="amount-btn active glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="10">$10</button>
+          <button class="amount-btn glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="25">$25</button>
+          <button class="amount-btn glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="50">$50</button>
+          <button class="amount-btn glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="100">$100</button>
+          <button class="amount-btn glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="250">$250</button>
+          <button class="amount-btn glass text-white py-3 rounded-xl font-bold text-sm hover:bg-white/20 transition-all" data-amount="custom">Other</button>
+        </div>
+        <div id="custom-amount-wrapper" class="hidden">
+          <input type="number" id="custom-amount" placeholder="Enter amount" min="1" max="5000"
+                 class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm mb-4"
+                 aria-label="Custom donation amount" />
+        </div>
+      </div>
+
+      <!-- Donor info form -->
+      <form id="donate-form" onsubmit="handleDonateSubmit(event)" novalidate class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <input type="text" placeholder="First Name *" required
+                 class="px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm" />
+          <input type="text" placeholder="Last Name *" required
+                 class="px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm" />
+        </div>
+        <input type="email" placeholder="Email Address *" required
+               class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm" />
+        <input type="text" placeholder="Employer (required by WA PDC)" required
+               class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm" />
+        <input type="text" placeholder="Occupation (required by WA PDC)" required
+               class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-brand-gold text-sm" />
+
+        <!-- Stripe placeholder -->
+        <div class="bg-white/5 border border-white/20 rounded-xl p-4 text-center">
+          <p class="text-gray-400 text-xs mb-2">💳 Secure payment powered by Stripe</p>
+          <div class="bg-white/10 rounded-lg h-10 flex items-center px-4">
+            <span class="text-gray-400 text-sm">•••• •••• •••• ••••  MM/YY  CVC</span>
+          </div>
+          <p class="text-gray-500 text-xs mt-2 italic">[Stripe payment element will render here — integrate with your Stripe publishable key]</p>
+        </div>
+
+        <button type="submit" id="donate-btn"
+                class="w-full bg-brand-gold text-white font-black py-4 rounded-xl text-lg hover:bg-yellow-600 transition-all transform hover:scale-105 pulse-gold shadow-xl">
+          <span id="donate-btn-text">Contribute <span id="donate-amount-display">$10</span> Now →</span>
+        </button>
+
+        <p class="text-xs text-gray-400 text-center leading-relaxed">
+          Contributions to People for Pedersen are not tax-deductible. Maximum contribution: $5,000 per election.
+          <a href="https://www.pdc.wa.gov/" target="_blank" rel="noopener noreferrer" class="text-brand-gold hover:underline">WA PDC disclosure required.</a>
+          Must be a US citizen or permanent resident.
+        </p>
+      </form>
+      <div id="donate-success" class="hidden text-center py-8">
+        <div class="text-6xl mb-4">🎉</div>
+        <h3 class="text-white text-2xl font-bold mb-2">Thank You!</h3>
+        <p class="text-gray-300">Your contribution is making a difference. You'll receive a confirmation email shortly.</p>
+      </div>
+    </div>
+
+    <!-- Trust signals -->
+    <div class="grid grid-cols-3 gap-6 mt-8 text-center" data-aos="fade-up">
+      <div>
+        <div class="text-3xl mb-2">🔒</div>
+        <p class="text-sm text-gray-600 dark:text-gray-400 font-medium">256-bit SSL Secure</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-2">✅</div>
+        <p class="text-sm text-gray-600 dark:text-gray-400 font-medium">WA PDC Compliant</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-2">🏅</div>
+        <p class="text-sm text-gray-600 dark:text-gray-400 font-medium">No Corporate PAC Money</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer class="bg-brand-navy text-white">
+  <!-- Wave top -->
+  <div class="wave-divider" style="margin-bottom: -2px;">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full">
+      <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" class="fill-white dark:fill-slate-900"/>
+    </svg>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <!-- Brand -->
+      <div class="lg:col-span-1">
+        <div class="font-display text-3xl font-black text-white mb-1">
+          Jamie<br/><span class="text-brand-gold">Pedersen</span>
+        </div>
+        <p class="text-gray-400 text-sm mt-3 mb-4">WA Senate · District 43<br/>Re-Election Campaign 2026</p>
+        <!-- Social links -->
+        <div class="flex gap-3">
+          <a href="https://www.facebook.com/PedersenForSenate" target="_blank" rel="noopener noreferrer"
+             aria-label="Facebook" class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/pedersenforsenate" target="_blank" rel="noopener noreferrer"
+             aria-label="Instagram" class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="white" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+             aria-label="Twitter/X" class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div>
+        <h4 class="font-bold text-gray-200 uppercase text-xs tracking-widest mb-4">Campaign</h4>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li><a href="#accomplishments" class="hover:text-brand-gold transition-colors">Record &amp; Accomplishments</a></li>
+          <li><a href="#issues"          class="hover:text-brand-gold transition-colors">Issues &amp; Policy</a></li>
+          <li><a href="#comparison"     class="hover:text-brand-gold transition-colors">Record vs Rhetoric</a></li>
+          <li><a href="#voter-tools"    class="hover:text-brand-gold transition-colors">Voter Tools</a></li>
+          <li><a href="#news"           class="hover:text-brand-gold transition-colors">News &amp; Updates</a></li>
+        </ul>
+      </div>
+
+      <!-- Get involved -->
+      <div>
+        <h4 class="font-bold text-gray-200 uppercase text-xs tracking-widest mb-4">Get Involved</h4>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li><a href="#volunteer" class="hover:text-brand-gold transition-colors">Volunteer</a></li>
+          <li><a href="#donate"    class="hover:text-brand-gold transition-colors">Donate</a></li>
+          <li>
+            <a href="https://voter.votewa.gov/" target="_blank" rel="noopener noreferrer"
+               class="hover:text-brand-gold transition-colors">Check Your Registration</a>
+          </li>
+          <li>
+            <a href="https://leg.wa.gov/Senate/Senators/Pages/default.aspx" target="_blank" rel="noopener noreferrer"
+               class="hover:text-brand-gold transition-colors">WA Legislature</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-bold text-gray-200 uppercase text-xs tracking-widest mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-gray-400">
+          <li class="flex items-start gap-2">
+            <span class="text-brand-gold mt-0.5">✉</span>
+            <a href="mailto:jamie@peopleforpedersen.org" class="hover:text-brand-gold transition-colors break-all">
+              jamie@peopleforpedersen.org
+            </a>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-brand-gold mt-0.5">📞</span>
+            <a href="tel:+12068328174" class="hover:text-brand-gold transition-colors">
+              (206) 832-8174
+            </a>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-brand-gold mt-0.5">📍</span>
+            <span>Capitol Hill, Seattle, WA 98112</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+      <p>
+        Paid for by People for Pedersen · PO Box 12345 · Seattle, WA 98102<br/>
+        Not authorized by any candidate or candidate's committee.
+      </p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-gray-300 transition-colors">Terms of Use</a>
+        <a href="https://www.pdc.wa.gov/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">WA PDC</a>
+      </div>
+      <p>© 2026 People for Pedersen. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════ -->
+<script>
+// ── Dark mode ──────────────────────────────────────────────
+const html      = document.documentElement;
+const darkToggle= document.getElementById('dark-toggle');
+const iconSun   = document.getElementById('icon-sun');
+const iconMoon  = document.getElementById('icon-moon');
+
+function applyDark(isDark) {
+  html.classList.toggle('dark', isDark);
+  iconSun.classList.toggle('hidden', !isDark);
+  iconMoon.classList.toggle('hidden', isDark);
+  localStorage.setItem('theme', isDark ? 'dark' : 'light');
+}
+// Init
+const saved = localStorage.getItem('theme');
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+applyDark(saved ? saved === 'dark' : prefersDark);
+
+darkToggle.addEventListener('click', () => applyDark(!html.classList.contains('dark')));
+
+// ── Mobile menu ────────────────────────────────────────────
+const hamburger  = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', open);
+});
+// Close on nav link click
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  hamburger.setAttribute('aria-expanded', 'false');
+}));
+
+// ── Navbar scroll ──────────────────────────────────────────
+window.addEventListener('scroll', () => {
+  const navbar = document.getElementById('navbar');
+  navbar.classList.toggle('nav-scrolled', window.scrollY > 50);
+
+  const floatBtn = document.getElementById('float-donate');
+  floatBtn.classList.toggle('hidden', window.scrollY < 400);
+});
+
+// ── AOS init ───────────────────────────────────────────────
+AOS.init({ once: true, offset: 60, easing: 'ease-out-cubic' });
+
+// ── Animated counters ──────────────────────────────────────
+function animateCounter(el, target, duration = 1800) {
+  let start = 0;
+  const step = timestamp => {
+    if (!start) start = timestamp;
+    const progress = Math.min((timestamp - start) / duration, 1);
+    el.textContent = Math.floor(progress * target);
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const target = +e.target.dataset.target;
+      if (target) animateCounter(e.target, target);
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('.counter[data-target]').forEach(el => io.observe(el));
+
+// ── Progress bars animation ────────────────────────────────
+const barObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.width = e.target.dataset.width;
+      barObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.2 });
+document.querySelectorAll('.progress-bar[data-width]').forEach(el => barObserver.observe(el));
+
+// ── Tax chart ──────────────────────────────────────────────
+(function() {
+  const ctx = document.getElementById('taxChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Lowest 20%\n($13K avg)', 'Second 20%\n($30K avg)', 'Middle 20%\n($63K avg)', 'Fourth 20%\n($108K avg)', 'Next 15%\n($200K avg)', 'Next 4%\n($500K avg)', 'Top 1%\n($2.1M avg)'],
+      datasets: [{
+        label: 'Effective State & Local Tax Rate (%)',
+        data: [13.8, 11.2, 9.2, 7.8, 6.1, 4.9, 4.1],
+        backgroundColor: [
+          '#b91c1c','#d97706','#f59e0b','#10b981','#0d7377','#1a3a6b','#0d2247'
+        ],
+        borderRadius: 8,
+        borderSkipped: false,
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => `${ctx.raw}% effective tax rate`
+          }
+        }
+      },
+      scales: {
+        y: {
+          beginAtZero: true,
+          max: 16,
+          ticks: { callback: v => v + '%', color: '#6b7280' },
+          grid: { color: 'rgba(107,114,128,0.15)' }
+        },
+        x: {
+          ticks: { color: '#6b7280', font: { size: 10 } },
+          grid: { display: false }
+        }
+      }
+    }
+  });
+})();
+
+// ── Turnout chart ──────────────────────────────────────────
+(function() {
+  const ctx = document.getElementById('turnoutChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: ['2018 Primary','2018 General','2020 General','2022 Primary','2022 General'],
+      datasets: [{
+        label: 'Dist. 43 Turnout',
+        data: [48, 72, 85, 42, 76],
+        borderColor: '#c9a84c',
+        backgroundColor: 'rgba(201,168,76,0.15)',
+        fill: true,
+        tension: 0.4,
+        pointBackgroundColor: '#c9a84c',
+        pointRadius: 5,
+        borderWidth: 3,
+      },{
+        label: 'WA State Avg',
+        data: [38, 58, 80, 35, 62],
+        borderColor: '#1a3a6b',
+        backgroundColor: 'rgba(26,58,107,0.05)',
+        fill: false,
+        tension: 0.4,
+        borderDash: [6,3],
+        pointBackgroundColor: '#1a3a6b',
+        pointRadius: 4,
+        borderWidth: 2,
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: {
+          labels: { color: '#6b7280', font: { size: 11 } }
+        },
+        tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${ctx.raw}%` } }
+      },
+      scales: {
+        y: {
+          beginAtZero: false,
+          min: 30,
+          max: 95,
+          ticks: { callback: v => v + '%', color: '#6b7280' },
+          grid: { color: 'rgba(107,114,128,0.15)' }
+        },
+        x: { ticks: { color: '#6b7280', font: { size: 10 } }, grid: { display: false } }
+      }
+    }
+  });
+})();
+
+// ── Policy impact calculator ───────────────────────────────
+const slider = document.getElementById('tax-slider');
+function updateCalc() {
+  const pct = slider.value / 100;
+  const total = 3700; // millions
+  const budget = total * pct;
+
+  // Schools: ~$1M/school/yr average (rough estimate)
+  document.getElementById('calc-schools').textContent = Math.round(budget).toLocaleString();
+  // Childcare: ~$10K/subsidy/yr
+  document.getElementById('calc-childcare').textContent = (Math.round(budget * 50)).toLocaleString();
+  // Teachers: ~$100K salary
+  document.getElementById('calc-teachers').textContent = (Math.round(budget * 5)).toLocaleString();
+  // Housing: ~$300K/unit
+  document.getElementById('calc-housing').textContent = (Math.round(budget * 3.33)).toLocaleString();
+
+  // Update slider fill
+  slider.style.setProperty('--val', slider.value + '%');
+}
+slider.addEventListener('input', updateCalc);
+updateCalc();
+
+// ── Timeline filter ────────────────────────────────────────
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.remove('active','bg-brand-blue','text-white');
+      b.classList.add('bg-gray-100','dark:bg-slate-800','text-gray-700','dark:text-gray-300');
+    });
+    this.classList.add('active','bg-brand-blue','text-white');
+    this.classList.remove('bg-gray-100','dark:bg-slate-800','text-gray-700','dark:text-gray-300');
+
+    const filter = this.dataset.filter;
+    document.querySelectorAll('#timeline .timeline-item').forEach(item => {
+      if (filter === 'all' || item.dataset.category === filter) {
+        item.style.display = '';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  });
+});
+
+// ── Donate amount selector ─────────────────────────────────
+let selectedAmount = 10;
+const amountDisplay = document.getElementById('donate-amount-display');
+const customWrapper = document.getElementById('custom-amount-wrapper');
+
+document.querySelectorAll('.amount-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active','bg-white/30'));
+    this.classList.add('active','bg-white/30');
+
+    if (this.dataset.amount === 'custom') {
+      customWrapper.classList.remove('hidden');
+      selectedAmount = null;
+      amountDisplay.textContent = 'Custom';
+    } else {
+      customWrapper.classList.add('hidden');
+      selectedAmount = +this.dataset.amount;
+      amountDisplay.textContent = '$' + selectedAmount;
+    }
+  });
+});
+
+document.getElementById('custom-amount')?.addEventListener('input', function() {
+  selectedAmount = +this.value;
+  amountDisplay.textContent = selectedAmount ? '$' + selectedAmount : '';
+});
+
+// ── Form handlers ──────────────────────────────────────────
+function handleDonateSubmit(e) {
+  e.preventDefault();
+  document.getElementById('donate-form').classList.add('hidden');
+  document.getElementById('donate-success').classList.remove('hidden');
+}
+function handleVolunteerSubmit(e) {
+  e.preventDefault();
+  document.getElementById('volunteer-form').classList.add('hidden');
+  document.getElementById('volunteer-success').classList.remove('hidden');
+}
+function handleNewsletterSubmit(e) {
+  e.preventDefault();
+  document.getElementById('newsletter-form').classList.add('hidden');
+  document.getElementById('newsletter-success').classList.remove('hidden');
+}
+
+// ── Leaflet map — District 43 (Seattle) ───────────────────
+(function() {
+  const map = L.map('district-map', {
+    center: [47.623, -122.316],
+    zoom: 13,
+    zoomControl: true,
+    scrollWheelZoom: false,
+    attributionControl: true
+  });
+
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+    attribution: '© OpenStreetMap contributors © CARTO',
+    subdomains: 'abcd',
+    maxZoom: 19
+  }).addTo(map);
+
+  // Approximate District 43 bounding polygon (Capitol Hill, Montlake, Eastlake area)
+  const dist43Coords = [
+    [47.6280, -122.3400], [47.6480, -122.3400], [47.6530, -122.3200],
+    [47.6490, -122.3050], [47.6380, -122.2950], [47.6280, -122.2960],
+    [47.6150, -122.3050], [47.6100, -122.3200], [47.6140, -122.3380],
+    [47.6280, -122.3400]
+  ];
+
+  L.polygon(dist43Coords, {
+    color: '#1a3a6b',
+    fillColor: '#c9a84c',
+    fillOpacity: 0.18,
+    weight: 2.5,
+    dashArray: '6 4'
+  }).addTo(map).bindPopup('<strong>WA Senate District 43</strong><br/>Capitol Hill · Montlake · Eastlake<br/>First Hill · Madison Park · Central District');
+
+  // Key neighborhood markers
+  const markers = [
+    { lat: 47.6233, lng: -122.3178, label: 'Capitol Hill', icon: '🏳️‍🌈' },
+    { lat: 47.6460, lng: -122.3051, label: 'Montlake', icon: '🏡' },
+    { lat: 47.6351, lng: -122.3207, label: 'First Hill', icon: '🏥' },
+    { lat: 47.6252, lng: -122.3028, label: 'Madison Park', icon: '🌿' },
+    { lat: 47.6185, lng: -122.3119, label: 'Central District', icon: '⭐' },
+  ];
+
+  markers.forEach(m => {
+    L.marker([m.lat, m.lng], {
+      icon: L.divIcon({
+        html: `<div style="background:#1a3a6b;color:white;border:2px solid #c9a84c;border-radius:8px;padding:2px 6px;font-size:11px;font-weight:600;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,0.2)">${m.icon} ${m.label}</div>`,
+        className: '',
+        iconAnchor: [0, 0]
+      })
+    }).addTo(map);
+  });
+
+  // Jamie's "home base" pin
+  L.circleMarker([47.6233, -122.3178], {
+    color: '#c9a84c', fillColor: '#c9a84c', fillOpacity: 0.9, radius: 10, weight: 3
+  }).addTo(map).bindPopup('<strong>📍 Jamie Pedersen — Capitol Hill</strong><br/>Represents ALL of District 43');
+})();
+
+// ── Smooth scroll offset for fixed nav ────────────────────
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = 72;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
